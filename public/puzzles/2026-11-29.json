@@ -1,0 +1,226 @@
+{
+  "start": "lei",
+  "target": [
+    "panelist",
+    "pantiles",
+    "plainest",
+    "liquated",
+    "pipefuls"
+  ],
+  "steps": [
+    {
+      "options": "nds"
+    },
+    {
+      "options": "ptu"
+    },
+    {
+      "options": "lus"
+    },
+    {
+      "options": "qzp"
+    },
+    {
+      "options": "fak"
+    }
+  ],
+  "dictionary": {
+    "n": [
+      "lien",
+      "line"
+    ],
+    "np": [],
+    "nt": [
+      "elint",
+      "inlet"
+    ],
+    "ntl": [
+      "lentil",
+      "lintel"
+    ],
+    "ntlq": [],
+    "ntlz": [],
+    "ntlp": [],
+    "ntu": [
+      "lutein"
+    ],
+    "ntuq": [],
+    "ntuz": [],
+    "ntup": [],
+    "nts": [
+      "elints",
+      "enlist",
+      "inlets",
+      "listen",
+      "silent",
+      "tinsel"
+    ],
+    "ntsq": [],
+    "ntsz": [],
+    "ntsp": [
+      "pintles",
+      "plenist"
+    ],
+    "ntspf": [],
+    "ntspa": [
+      "panelist",
+      "pantiles",
+      "plainest"
+    ],
+    "ntspk": [],
+    "nu": [],
+    "d": [
+      "deil",
+      "deli",
+      "diel",
+      "idle",
+      "lied"
+    ],
+    "dp": [
+      "piled",
+      "plied"
+    ],
+    "dpl": [
+      "pilled"
+    ],
+    "dplq": [],
+    "dplz": [],
+    "dplp": [],
+    "dpu": [],
+    "dps": [
+      "dispel",
+      "lisped",
+      "sliped",
+      "spiled"
+    ],
+    "dpsq": [],
+    "dpsz": [],
+    "dpsp": [
+      "slipped"
+    ],
+    "dpspf": [],
+    "dpspa": [],
+    "dpspk": [],
+    "dt": [
+      "tilde",
+      "tiled"
+    ],
+    "dtl": [
+      "lilted",
+      "tilled"
+    ],
+    "dtlq": [],
+    "dtlz": [],
+    "dtlp": [],
+    "dtu": [
+      "dilute"
+    ],
+    "dtuq": [
+      "quilted"
+    ],
+    "dtuqf": [],
+    "dtuqa": [
+      "liquated"
+    ],
+    "dtuqk": [],
+    "dtuz": [],
+    "dtup": [],
+    "dts": [
+      "delist",
+      "idlest",
+      "listed",
+      "silted",
+      "tildes"
+    ],
+    "dtsq": [],
+    "dtsz": [],
+    "dtsp": [],
+    "du": [],
+    "s": [
+      "isle",
+      "leis",
+      "lies"
+    ],
+    "sp": [
+      "piles",
+      "plies",
+      "slipe",
+      "speil",
+      "spiel",
+      "spile"
+    ],
+    "spl": [],
+    "spu": [
+      "pileus"
+    ],
+    "spuq": [],
+    "spuz": [],
+    "spup": [
+      "pileups",
+      "uppiles"
+    ],
+    "spupf": [
+      "pipefuls"
+    ],
+    "spupa": [],
+    "spupk": [],
+    "sps": [
+      "plisse",
+      "slipes",
+      "speils",
+      "spiels",
+      "spiles"
+    ],
+    "spsq": [],
+    "spsz": [
+      "zipless"
+    ],
+    "spszf": [],
+    "spsza": [],
+    "spszk": [],
+    "spsp": [],
+    "st": [
+      "islet",
+      "istle",
+      "stile",
+      "tiles"
+    ],
+    "stl": [
+      "illest",
+      "listel"
+    ],
+    "stlq": [],
+    "stlz": [],
+    "stlp": [],
+    "stu": [],
+    "sts": [
+      "islets",
+      "istles",
+      "sliest",
+      "stiles"
+    ],
+    "stsq": [],
+    "stsz": [],
+    "stsp": [
+      "stipels",
+      "tipless"
+    ],
+    "stspf": [],
+    "stspa": [],
+    "stspk": [],
+    "su": [
+      "ileus",
+      "lieus"
+    ],
+    "sul": [],
+    "suu": [],
+    "sus": []
+  },
+  "scoreTokens": [
+    "7935c3168791ba334c65d2620392079dd172b866d95664779c92586644006dc9",
+    "474212540f369131242ddbe00cc120e2202c8074cdc2626cb768b33cb0a22fea",
+    "a00eff1884968e739653a7d2894d2613f2695b19f37cd5acc8ce2760fbc2310c",
+    "11d97d80d097a128285d371fb7a20ef5dddf8a9081388d2706f2f7923c7c2591",
+    "22f06240b5a1163059dfead2c9a1db3a8799ccb4a5a92edf5a5651b61a57522a"
+  ]
+}
