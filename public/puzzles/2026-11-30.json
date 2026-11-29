@@ -1,0 +1,157 @@
+{
+  "start": "pus",
+  "target": [
+    "upstater",
+    "guipures",
+    "ruptures"
+  ],
+  "steps": [
+    {
+      "options": "ayr"
+    },
+    {
+      "options": "but"
+    },
+    {
+      "options": "she"
+    },
+    {
+      "options": "gir"
+    },
+    {
+      "options": "tgb"
+    }
+  ],
+  "dictionary": {
+    "a": [
+      "upas"
+    ],
+    "ab": [],
+    "au": [],
+    "at": [
+      "sputa",
+      "stupa"
+    ],
+    "ats": [
+      "stupas"
+    ],
+    "atsg": [],
+    "atsi": [],
+    "atsr": [],
+    "ath": [],
+    "ate": [
+      "taupes"
+    ],
+    "ateg": [
+      "upstage"
+    ],
+    "ategt": [],
+    "ategg": [],
+    "ategb": [],
+    "atei": [],
+    "ater": [
+      "pasture",
+      "uprates",
+      "upstare",
+      "uptears"
+    ],
+    "atert": [
+      "upstater"
+    ],
+    "aterg": [],
+    "aterb": [],
+    "y": [
+      "yups"
+    ],
+    "yb": [],
+    "yu": [],
+    "yt": [],
+    "r": [
+      "purs",
+      "spur"
+    ],
+    "rb": [
+      "burps"
+    ],
+    "rbs": [],
+    "rbh": [],
+    "rbe": [
+      "superb"
+    ],
+    "rbeg": [],
+    "rbei": [],
+    "rber": [],
+    "ru": [
+      "usurp"
+    ],
+    "rus": [
+      "usurps"
+    ],
+    "rusg": [],
+    "rusi": [],
+    "rusr": [],
+    "ruh": [
+      "uprush"
+    ],
+    "ruhg": [],
+    "ruhi": [],
+    "ruhr": [],
+    "rue": [
+      "pursue"
+    ],
+    "rueg": [
+      "upsurge"
+    ],
+    "ruegt": [],
+    "ruegg": [],
+    "ruegb": [],
+    "ruei": [
+      "euripus"
+    ],
+    "rueit": [],
+    "rueig": [
+      "guipures"
+    ],
+    "rueib": [],
+    "ruer": [
+      "pursuer",
+      "usurper"
+    ],
+    "ruert": [
+      "ruptures"
+    ],
+    "ruerg": [],
+    "ruerb": [],
+    "rt": [
+      "spurt",
+      "turps"
+    ],
+    "rts": [
+      "spurts"
+    ],
+    "rtsg": [],
+    "rtsi": [
+      "purists",
+      "upstirs"
+    ],
+    "rtsit": [],
+    "rtsig": [],
+    "rtsib": [],
+    "rtsr": [],
+    "rth": [],
+    "rte": [
+      "erupts",
+      "purest"
+    ],
+    "rteg": [],
+    "rtei": [],
+    "rter": []
+  },
+  "scoreTokens": [
+    "e3896cf43f889507b4b8368026f37d986b8d7820ed3fc8e8ccf7d7ecad971106",
+    "ebfbccfdbe2d669a285838050370217c83d6dc8ff12a5b2da550d31db329aa6c",
+    "5daf301efb762da6a6eaca7310d61e47c88d633dbe98287e37e45f0e9d1353f5",
+    "6e32a0fe6d8a8b92161699f2b02c7a187518bc7dd3e0a1e114490c3570f69de3",
+    "7f2a80a6f4f2665918019fabe87d6f1eccb6c66c3ee27d5ef0a8fb6681885c19"
+  ]
+}
