@@ -1,0 +1,104 @@
+{
+  "start": "sow",
+  "target": [
+    "swobbing"
+  ],
+  "steps": [
+    {
+      "options": "hnp"
+    },
+    {
+      "options": "ieo"
+    },
+    {
+      "options": "gux"
+    },
+    {
+      "options": "gqb"
+    },
+    {
+      "options": "kvb"
+    }
+  ],
+  "dictionary": {
+    "h": [
+      "hows",
+      "show"
+    ],
+    "hi": [],
+    "he": [
+      "howes",
+      "whose"
+    ],
+    "heg": [],
+    "heu": [],
+    "hex": [],
+    "ho": [
+      "whoso",
+      "woosh"
+    ],
+    "hog": [],
+    "hou": [],
+    "hox": [],
+    "n": [
+      "nows",
+      "owns",
+      "snow",
+      "sown",
+      "wons"
+    ],
+    "ni": [
+      "winos"
+    ],
+    "nig": [
+      "sowing"
+    ],
+    "nigg": [],
+    "nigq": [],
+    "nigb": [
+      "bowings",
+      "bowsing"
+    ],
+    "nigbk": [],
+    "nigbv": [],
+    "nigbb": [
+      "swobbing"
+    ],
+    "niu": [],
+    "nix": [],
+    "ne": [
+      "enows",
+      "owsen"
+    ],
+    "neg": [],
+    "neu": [],
+    "nex": [],
+    "no": [
+      "swoon"
+    ],
+    "nog": [],
+    "nou": [],
+    "nox": [],
+    "p": [
+      "pows",
+      "swop",
+      "wops"
+    ],
+    "pi": [],
+    "pe": [],
+    "po": [
+      "swoop",
+      "woops"
+    ],
+    "pog": [],
+    "pou": [],
+    "pox": []
+  },
+  "scoreTokens": [
+    "b2fd9baa0eb04b91f49c3e9c6296eafee5688a94165dee7bda06e2aea6fbe4bb",
+    "4f517166b4ace145b2bb754399795321a12049dca164650ad8e8430bc4d6e2a2",
+    "bf6de92f869b8df056dd27921481890ecc508a06d3046f140ffebeb904356716",
+    "0d60828c35d30dcad6a0114b8834ded6e8b5ac2880e1700c7ad6482e0c52f6c0",
+    "e5e1a4ea2f0aa44983fbd262fe6787868965a03949ced7eba21d5fb50f03bf52"
+  ]
+}
