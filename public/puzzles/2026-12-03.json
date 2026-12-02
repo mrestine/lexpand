@@ -1,0 +1,144 @@
+{
+  "start": "ire",
+  "target": [
+    "prisoner",
+    "firearms"
+  ],
+  "steps": [
+    {
+      "options": "pfm"
+    },
+    {
+      "options": "szi"
+    },
+    {
+      "options": "fob"
+    },
+    {
+      "options": "rjh"
+    },
+    {
+      "options": "ona"
+    }
+  ],
+  "dictionary": {
+    "p": [
+      "peri",
+      "pier",
+      "ripe"
+    ],
+    "ps": [
+      "peris",
+      "piers",
+      "pries",
+      "prise",
+      "ripes",
+      "speir",
+      "spier",
+      "spire"
+    ],
+    "psf": [],
+    "pso": [
+      "poiser"
+    ],
+    "psor": [
+      "prosier"
+    ],
+    "psoro": [],
+    "psorn": [
+      "prisoner"
+    ],
+    "psora": [],
+    "psoj": [],
+    "psoh": [],
+    "psb": [],
+    "pz": [
+      "prize"
+    ],
+    "pzf": [],
+    "pzo": [],
+    "pzb": [],
+    "pi": [],
+    "f": [
+      "fire",
+      "reif",
+      "rife"
+    ],
+    "fs": [
+      "fires",
+      "fries",
+      "frise",
+      "reifs",
+      "serif"
+    ],
+    "fsf": [
+      "fifers"
+    ],
+    "fsfr": [],
+    "fsfj": [],
+    "fsfh": [
+      "sheriff"
+    ],
+    "fsfho": [],
+    "fsfhn": [],
+    "fsfha": [],
+    "fso": [],
+    "fsb": [
+      "briefs",
+      "fibers",
+      "fibres"
+    ],
+    "fsbr": [],
+    "fsbj": [],
+    "fsbh": [],
+    "fz": [],
+    "fi": [],
+    "m": [
+      "emir",
+      "mire",
+      "rime"
+    ],
+    "ms": [
+      "emirs",
+      "mires",
+      "miser",
+      "rimes"
+    ],
+    "msf": [
+      "fermis"
+    ],
+    "msfr": [
+      "firmers"
+    ],
+    "msfro": [],
+    "msfrn": [],
+    "msfra": [
+      "firearms"
+    ],
+    "msfj": [],
+    "msfh": [],
+    "mso": [
+      "isomer",
+      "moires",
+      "rimose"
+    ],
+    "msor": [],
+    "msoj": [],
+    "msoh": [
+      "heroism"
+    ],
+    "msoho": [],
+    "msohn": [],
+    "msoha": [],
+    "msb": [],
+    "mz": [],
+    "mi": []
+  },
+  "scoreTokens": [
+    "caaddf4074bd43c094c03eb9b0b0ee3443f56bcbebf9d2deb918076f220633f8",
+    "ca7ac0292cf5f2c55c1535710358bd27fc0817fb286069fdac2e36be1d28b38d",
+    "478f93111ffeaeaf72045759219a8e02a15452bc1cf1b4e9b7a6260265f622be",
+    "0a537515fcda615b1156cb989a352be36f0b1a836375e483d992e9a3ed657e1f",
+    "cef0044f751da203b4d97cbdeee13aabafa3e12ba7accf8ec20719dc2730e062"
+  ]
+}
