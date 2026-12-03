@@ -1,0 +1,114 @@
+{
+  "start": "mol",
+  "target": [
+    "blossomy"
+  ],
+  "steps": [
+    {
+      "options": "ohd"
+    },
+    {
+      "options": "bet"
+    },
+    {
+      "options": "ybs"
+    },
+    {
+      "options": "esy"
+    },
+    {
+      "options": "bmy"
+    }
+  ],
+  "dictionary": {
+    "o": [
+      "loom",
+      "mool"
+    ],
+    "ob": [
+      "bloom"
+    ],
+    "oby": [
+      "bloomy"
+    ],
+    "obye": [],
+    "obys": [],
+    "obyy": [],
+    "obb": [],
+    "obs": [
+      "blooms"
+    ],
+    "obse": [],
+    "obss": [
+      "blossom"
+    ],
+    "obssb": [],
+    "obssm": [],
+    "obssy": [
+      "blossomy"
+    ],
+    "obsy": [],
+    "oe": [],
+    "ot": [
+      "molto"
+    ],
+    "oty": [],
+    "otb": [],
+    "ots": [],
+    "h": [
+      "holm"
+    ],
+    "hb": [],
+    "he": [
+      "mohel"
+    ],
+    "hey": [
+      "homely"
+    ],
+    "heye": [],
+    "heys": [],
+    "heyy": [],
+    "heb": [],
+    "hes": [
+      "mohels"
+    ],
+    "hese": [],
+    "hess": [],
+    "hesy": [],
+    "ht": [],
+    "d": [
+      "mold"
+    ],
+    "db": [],
+    "de": [
+      "model"
+    ],
+    "dey": [
+      "melody"
+    ],
+    "deye": [],
+    "deys": [],
+    "deyy": [],
+    "deb": [
+      "mobled"
+    ],
+    "debe": [],
+    "debs": [],
+    "deby": [],
+    "des": [
+      "models",
+      "seldom"
+    ],
+    "dese": [],
+    "dess": [],
+    "desy": [],
+    "dt": []
+  },
+  "scoreTokens": [
+    "70fc67700ed0f52d036714aa570f8f7aa29fa5ea0bd9d868fc432303c048f290",
+    "32da36df0dfebc26a549c2e40a43c5bdf33932a1adcd746416c3baf80ccdb717",
+    "56dd710813b20271db17baa82480fe9fbeabcbff2c88c1a463395a6faef54bbf",
+    "a1fc00ccecbaafef9f718c4b4262dfea82a9c36254d14069e4d70fe8f6e76f63",
+    "cb4b1ddda7c97aae3f4d4e862bce04b7599faa231e34958033d9d2f31464482f"
+  ]
+}
