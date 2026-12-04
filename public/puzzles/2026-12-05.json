@@ -1,0 +1,148 @@
+{
+  "start": "sat",
+  "target": [
+    "banquets"
+  ],
+  "steps": [
+    {
+      "options": "wum"
+    },
+    {
+      "options": "cer"
+    },
+    {
+      "options": "bwt"
+    },
+    {
+      "options": "bny"
+    },
+    {
+      "options": "aeq"
+    }
+  ],
+  "dictionary": {
+    "w": [
+      "staw",
+      "swat",
+      "taws",
+      "twas",
+      "wast",
+      "wats"
+    ],
+    "wc": [],
+    "we": [
+      "sweat",
+      "tawse",
+      "twaes",
+      "waste"
+    ],
+    "web": [],
+    "wew": [],
+    "wet": [],
+    "wr": [
+      "straw",
+      "swart",
+      "warts"
+    ],
+    "wrb": [],
+    "wrw": [],
+    "wrt": [],
+    "u": [
+      "taus",
+      "utas"
+    ],
+    "uc": [
+      "scuta"
+    ],
+    "ucb": [
+      "sacbut"
+    ],
+    "ucbb": [],
+    "ucbn": [],
+    "ucby": [],
+    "ucw": [],
+    "uct": [],
+    "ue": [
+      "saute"
+    ],
+    "ueb": [
+      "beauts"
+    ],
+    "uebb": [],
+    "uebn": [
+      "butanes"
+    ],
+    "uebna": [],
+    "uebne": [],
+    "uebnq": [
+      "banquets"
+    ],
+    "ueby": [],
+    "uew": [],
+    "uet": [
+      "astute",
+      "statue"
+    ],
+    "uetb": [
+      "battues"
+    ],
+    "uetba": [],
+    "uetbe": [],
+    "uetbq": [],
+    "uetn": [
+      "attunes",
+      "nutates",
+      "tautens",
+      "tetanus",
+      "unstate"
+    ],
+    "uetna": [],
+    "uetne": [],
+    "uetnq": [],
+    "uety": [],
+    "ur": [
+      "sutra"
+    ],
+    "urb": [],
+    "urw": [],
+    "urt": [],
+    "m": [
+      "mast",
+      "mats",
+      "tams"
+    ],
+    "mc": [],
+    "me": [
+      "mates",
+      "meats",
+      "satem",
+      "steam",
+      "tames",
+      "teams"
+    ],
+    "meb": [],
+    "mew": [],
+    "met": [
+      "mattes",
+      "tamest"
+    ],
+    "metb": [],
+    "metn": [],
+    "mety": [],
+    "mr": [
+      "marts",
+      "smart",
+      "trams"
+    ],
+    "mrb": [],
+    "mrw": [],
+    "mrt": []
+  },
+  "scoreTokens": [
+    "c312bd2fe286eb15843b20c580953550014d296427634979570ee685f739dce4",
+    "17c98d3473e1f395ab5537b310fd77097eceb402dc261868ad3059240270b1aa",
+    "594eaaeae1f6bdf3d7ab6176ab24b95ef175b09d0726246d05d1f39e559f8b91",
+    "73584bb8da68f4027fd976af9fe47bb8f56f1ec583512061ab52205cf9182f04",
+    "e459a8b2b5e85b3b07addc71575047cc511e2152aa1b5b81b7484c825ba49762"
+  ]
+}
