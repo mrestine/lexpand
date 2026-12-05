@@ -1,0 +1,135 @@
+{
+  "start": "dol",
+  "target": [
+    "poleaxed",
+    "sepaloid",
+    "euploids",
+    "implodes"
+  ],
+  "steps": [
+    {
+      "options": "wes"
+    },
+    {
+      "options": "hkp"
+    },
+    {
+      "options": "evi"
+    },
+    {
+      "options": "xsv"
+    },
+    {
+      "options": "aum"
+    }
+  ],
+  "dictionary": {
+    "w": [
+      "wold"
+    ],
+    "wh": [],
+    "wk": [],
+    "wp": [],
+    "e": [
+      "dole",
+      "lode"
+    ],
+    "eh": [
+      "dhole",
+      "holed"
+    ],
+    "ehe": [],
+    "ehv": [],
+    "ehi": [],
+    "ek": [],
+    "ep": [
+      "loped",
+      "poled"
+    ],
+    "epe": [
+      "eloped"
+    ],
+    "epex": [
+      "explode"
+    ],
+    "epexa": [
+      "poleaxed"
+    ],
+    "epexu": [],
+    "epexm": [],
+    "epes": [],
+    "epev": [
+      "develop"
+    ],
+    "epeva": [],
+    "epevu": [],
+    "epevm": [],
+    "epv": [],
+    "epi": [
+      "diploe",
+      "dipole"
+    ],
+    "epix": [],
+    "epis": [
+      "despoil",
+      "diploes",
+      "dipoles",
+      "spoiled"
+    ],
+    "episa": [
+      "sepaloid"
+    ],
+    "episu": [
+      "euploids"
+    ],
+    "epism": [
+      "implodes"
+    ],
+    "epiv": [],
+    "s": [
+      "dols",
+      "olds",
+      "sold"
+    ],
+    "sh": [
+      "holds"
+    ],
+    "she": [
+      "dholes"
+    ],
+    "shex": [],
+    "shes": [
+      "sloshed"
+    ],
+    "shesa": [],
+    "shesu": [],
+    "shesm": [],
+    "shev": [],
+    "shv": [],
+    "shi": [
+      "oldish"
+    ],
+    "shix": [],
+    "shis": [],
+    "shiv": [],
+    "sk": [],
+    "sp": [
+      "plods"
+    ],
+    "spe": [
+      "sloped"
+    ],
+    "spex": [],
+    "spes": [],
+    "spev": [],
+    "spv": [],
+    "spi": []
+  },
+  "scoreTokens": [
+    "9abe1c44574f3d27c730aa362d4790ac261487915c7335b473135aa9cc92f317",
+    "fbafa8b305c093c687e6bfab61f5f6a12083e2f3a15e0818cb17adafec2a3d33",
+    "435384e2c86f009a8198904c9520ea3d301c6414fb00efaa16ac003f1447219d",
+    "4d76a40592798cdb714b4ec12c89c80af7153a83608b2ae1082f2d13f5b08219",
+    "df8ff20dd69415113bf774269aec150498f0e5ea855945289af027b1c61a766e"
+  ]
+}
