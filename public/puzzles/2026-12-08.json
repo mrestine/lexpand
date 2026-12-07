@@ -1,0 +1,146 @@
+{
+  "start": "ane",
+  "target": [
+    "pancreas",
+    "entrants",
+    "patterns",
+    "transept",
+    "trapnest"
+  ],
+  "steps": [
+    {
+      "options": "ctv"
+    },
+    {
+      "options": "nph"
+    },
+    {
+      "options": "yta"
+    },
+    {
+      "options": "ksh"
+    },
+    {
+      "options": "owr"
+    }
+  ],
+  "dictionary": {
+    "c": [
+      "acne",
+      "cane"
+    ],
+    "cn": [
+      "nance"
+    ],
+    "cny": [],
+    "cnt": [],
+    "cna": [],
+    "cp": [
+      "pecan"
+    ],
+    "cpy": [],
+    "cpt": [],
+    "cpa": [
+      "canape"
+    ],
+    "cpak": [
+      "pancake"
+    ],
+    "cpako": [],
+    "cpakw": [],
+    "cpakr": [],
+    "cpas": [
+      "canapes"
+    ],
+    "cpaso": [],
+    "cpasw": [],
+    "cpasr": [
+      "pancreas"
+    ],
+    "cpah": [
+      "panache"
+    ],
+    "cpaho": [],
+    "cpahw": [],
+    "cpahr": [],
+    "ch": [
+      "hance"
+    ],
+    "chy": [],
+    "cht": [],
+    "cha": [],
+    "t": [
+      "ante",
+      "etna",
+      "neat"
+    ],
+    "tn": [
+      "anent"
+    ],
+    "tny": [],
+    "tnt": [
+      "tenant"
+    ],
+    "tntk": [],
+    "tnts": [
+      "tannest",
+      "tenants"
+    ],
+    "tntso": [],
+    "tntsw": [],
+    "tntsr": [
+      "entrants"
+    ],
+    "tnth": [],
+    "tna": [],
+    "tp": [
+      "paten"
+    ],
+    "tpy": [],
+    "tpt": [
+      "patent",
+      "patten"
+    ],
+    "tptk": [],
+    "tpts": [
+      "patents",
+      "pattens"
+    ],
+    "tptso": [],
+    "tptsw": [],
+    "tptsr": [
+      "patterns",
+      "transept",
+      "trapnest"
+    ],
+    "tpth": [],
+    "tpa": [],
+    "th": [
+      "neath",
+      "thane"
+    ],
+    "thy": [],
+    "tht": [],
+    "tha": [],
+    "v": [
+      "nave",
+      "vane",
+      "vena"
+    ],
+    "vn": [],
+    "vp": [],
+    "vh": [
+      "haven"
+    ],
+    "vhy": [],
+    "vht": [],
+    "vha": []
+  },
+  "scoreTokens": [
+    "65a2f10252f3288e1066ada2b0144cedf567df0325a94bac0867f5dddb0296df",
+    "41352f857b59ce4f2fbe95090b163bb8b50a47e3290f0ffada548047c1e85ca1",
+    "384433f114e714ae237ce01394098de546ab3f859920a10bcf154981e56977c9",
+    "e2e1b332b4036dbbcf132d622f32aca4e0568b6f30fbfe16102bb8eace2ae475",
+    "845673f524527d1029097ac9ec91bc68caa628f15cc700cf3fd90fa92564d482"
+  ]
+}
