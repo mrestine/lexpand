@@ -1,0 +1,104 @@
+{
+  "start": "mem",
+  "target": [
+    "immeshed"
+  ],
+  "steps": [
+    {
+      "options": "ios"
+    },
+    {
+      "options": "oia"
+    },
+    {
+      "options": "hyd"
+    },
+    {
+      "options": "xyd"
+    },
+    {
+      "options": "eco"
+    }
+  ],
+  "dictionary": {
+    "i": [
+      "mime"
+    ],
+    "io": [
+      "mimeo"
+    ],
+    "ioh": [],
+    "ioy": [],
+    "iod": [],
+    "ii": [],
+    "ia": [
+      "mamie"
+    ],
+    "iah": [
+      "maihem"
+    ],
+    "iahx": [],
+    "iahy": [],
+    "iahd": [],
+    "iay": [],
+    "iad": [
+      "maimed"
+    ],
+    "iadx": [],
+    "iady": [],
+    "iadd": [],
+    "o": [
+      "memo",
+      "mome"
+    ],
+    "oo": [],
+    "oi": [
+      "mimeo"
+    ],
+    "oih": [],
+    "oiy": [],
+    "oid": [],
+    "oa": [],
+    "s": [
+      "mems"
+    ],
+    "so": [
+      "memos",
+      "momes"
+    ],
+    "soh": [],
+    "soy": [],
+    "sod": [
+      "modems"
+    ],
+    "sodx": [],
+    "sody": [],
+    "sodd": [],
+    "si": [
+      "mimes"
+    ],
+    "sih": [
+      "immesh"
+    ],
+    "sihx": [],
+    "sihy": [],
+    "sihd": [
+      "shimmed"
+    ],
+    "sihde": [
+      "immeshed"
+    ],
+    "sihdc": [],
+    "sihdo": [],
+    "siy": [],
+    "sid": [],
+    "sa": []
+  },
+  "scoreTokens": [
+    "492999254c0d5f5604add1ebd7979d8d0a10a3db22e8fbd68a8b2ebdb6a549d4",
+    "5679f605d36326cfccebae06db95bebbc0e7ecdf888dd310b6a2acc1ad3d7734",
+    "22d1d84a17f29d48afb460c76cb96447d609ab33979caa00bc8c3a84d1ac7833",
+    "ca553bb4217a3c2ecbde5c989275e9fee196d2eaa7a9a9d599f8614b4ff69835",
+    "26dce4fc9f06e4e3ed234876e9f9ce9b2514fce0050d6ef9ffe608b792f9f60d"
+  ]
+}
