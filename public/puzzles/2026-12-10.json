@@ -1,0 +1,174 @@
+{
+  "start": "reb",
+  "target": [
+    "globbier",
+    "trilobed",
+    "brambled"
+  ],
+  "steps": [
+    {
+      "options": "oia"
+    },
+    {
+      "options": "gdj"
+    },
+    {
+      "options": "ltx"
+    },
+    {
+      "options": "btk"
+    },
+    {
+      "options": "mzo"
+    }
+  ],
+  "dictionary": {
+    "o": [
+      "bore",
+      "robe"
+    ],
+    "og": [],
+    "od": [
+      "bored",
+      "orbed",
+      "robed"
+    ],
+    "odl": [
+      "bolder",
+      "bordel"
+    ],
+    "odlb": [],
+    "odlt": [],
+    "odlk": [],
+    "odt": [
+      "debtor"
+    ],
+    "odtb": [],
+    "odtt": [],
+    "odtk": [],
+    "odx": [],
+    "oj": [],
+    "i": [
+      "bier",
+      "brie"
+    ],
+    "ig": [
+      "giber"
+    ],
+    "igl": [
+      "gerbil"
+    ],
+    "iglb": [
+      "glibber",
+      "gribble"
+    ],
+    "iglbm": [],
+    "iglbz": [],
+    "iglbo": [
+      "globbier"
+    ],
+    "iglt": [
+      "gilbert"
+    ],
+    "igltm": [],
+    "igltz": [],
+    "iglto": [],
+    "iglk": [],
+    "igt": [
+      "begirt"
+    ],
+    "igtb": [],
+    "igtt": [],
+    "igtk": [],
+    "igx": [],
+    "id": [
+      "bider",
+      "bride",
+      "rebid"
+    ],
+    "idl": [
+      "birled",
+      "bridle"
+    ],
+    "idlb": [
+      "dibbler",
+      "dribble"
+    ],
+    "idlbm": [],
+    "idlbz": [],
+    "idlbo": [],
+    "idlt": [
+      "driblet"
+    ],
+    "idltm": [],
+    "idltz": [],
+    "idlto": [
+      "trilobed"
+    ],
+    "idlk": [],
+    "idt": [],
+    "idx": [],
+    "ij": [
+      "jiber"
+    ],
+    "ijl": [],
+    "ijt": [],
+    "ijx": [],
+    "a": [
+      "bare",
+      "bear",
+      "brae"
+    ],
+    "ag": [
+      "barge"
+    ],
+    "agl": [
+      "garble"
+    ],
+    "aglb": [
+      "gabbler",
+      "grabble"
+    ],
+    "aglbm": [],
+    "aglbz": [],
+    "aglbo": [],
+    "aglt": [],
+    "aglk": [],
+    "agt": [],
+    "agx": [],
+    "ad": [
+      "ardeb",
+      "barde",
+      "bared",
+      "beard",
+      "bread",
+      "debar"
+    ],
+    "adl": [
+      "balder",
+      "blared"
+    ],
+    "adlb": [
+      "dabbler",
+      "drabble",
+      "rabbled"
+    ],
+    "adlbm": [
+      "brambled"
+    ],
+    "adlbz": [],
+    "adlbo": [],
+    "adlt": [],
+    "adlk": [],
+    "adt": [],
+    "adx": [],
+    "aj": []
+  },
+  "scoreTokens": [
+    "0e3d072a6486212707f08fc48253052e8fa6d25546c0cfab205b488e0fd727d5",
+    "b3c0ce22b493ed8eaf47aad6da93b87bdb3140c463643f4f87a8f03d9c666eb6",
+    "6c9c666a5ebd799cabe748ef8992ac07c60d8ede4743a32df52c07441b633093",
+    "b8a7ec28a93aa4105e790bf1dcd52fefe6e2d287f74ce28c6ea83953275f7ce4",
+    "a83840240eebb1110b2599af70fc9ad5bf1b088eaf8db0f803e5673e4f786d5f"
+  ]
+}
