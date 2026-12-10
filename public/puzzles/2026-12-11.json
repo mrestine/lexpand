@@ -1,0 +1,120 @@
+{
+  "start": "rut",
+  "target": [
+    "tortured",
+    "obtruder"
+  ],
+  "steps": [
+    {
+      "options": "gdy"
+    },
+    {
+      "options": "eqs"
+    },
+    {
+      "options": "tfb"
+    },
+    {
+      "options": "wdo"
+    },
+    {
+      "options": "rcz"
+    }
+  ],
+  "dictionary": {
+    "g": [
+      "trug"
+    ],
+    "ge": [],
+    "gq": [],
+    "gs": [
+      "trugs"
+    ],
+    "gst": [],
+    "gsf": [],
+    "gsb": [],
+    "d": [
+      "turd"
+    ],
+    "de": [
+      "trued"
+    ],
+    "det": [
+      "rutted"
+    ],
+    "detw": [],
+    "detd": [],
+    "deto": [
+      "tutored"
+    ],
+    "detor": [
+      "tortured"
+    ],
+    "detoc": [],
+    "detoz": [],
+    "def": [
+      "turfed"
+    ],
+    "defw": [],
+    "defd": [],
+    "defo": [],
+    "deb": [
+      "bruted"
+    ],
+    "debw": [],
+    "debd": [],
+    "debo": [
+      "doubter",
+      "obtrude",
+      "outbred",
+      "redoubt"
+    ],
+    "debor": [
+      "obtruder"
+    ],
+    "deboc": [],
+    "deboz": [],
+    "dq": [],
+    "ds": [
+      "durst",
+      "turds"
+    ],
+    "dst": [],
+    "dsf": [],
+    "dsb": [],
+    "y": [
+      "yurt"
+    ],
+    "ye": [
+      "tuyer"
+    ],
+    "yet": [],
+    "yef": [],
+    "yeb": [],
+    "yq": [],
+    "ys": [
+      "rusty",
+      "yurts"
+    ],
+    "yst": [
+      "trusty"
+    ],
+    "ystw": [],
+    "ystd": [],
+    "ysto": [
+      "tryouts"
+    ],
+    "ystor": [],
+    "ystoc": [],
+    "ystoz": [],
+    "ysf": [],
+    "ysb": []
+  },
+  "scoreTokens": [
+    "0080e0f8956be71e25f9a176f09fe5b5069afeb51881740dbfadeddddb03d692",
+    "e1b22632dc4f2d086001d07154b66ae818486431c3e4e073c8b247721d9080f5",
+    "ac0097ecb96109b973bc8132f2dbb0d78558748c8d99c9d57bd3cfa9f535fe7c",
+    "2437a2b228b6cd53d6bc4976ad11fc0385bc8ae98db36e04dbb0117737abccd7",
+    "968858a7d74f3e5130b35001dd21c094c501e5bd745fb25e2ccd0e755ec6eb0a"
+  ]
+}
