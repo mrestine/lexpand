@@ -1,0 +1,161 @@
+{
+  "start": "del",
+  "target": [
+    "resaddle",
+    "snuggled"
+  ],
+  "steps": [
+    {
+      "options": "ehu"
+    },
+    {
+      "options": "arg"
+    },
+    {
+      "options": "csb"
+    },
+    {
+      "options": "agz"
+    },
+    {
+      "options": "ndb"
+    }
+  ],
+  "dictionary": {
+    "e": [
+      "dele"
+    ],
+    "ea": [],
+    "er": [
+      "elder"
+    ],
+    "erc": [],
+    "ers": [
+      "elders"
+    ],
+    "ersa": [
+      "dealers",
+      "leaders"
+    ],
+    "ersan": [],
+    "ersad": [
+      "resaddle"
+    ],
+    "ersab": [],
+    "ersg": [
+      "gelders",
+      "ledgers",
+      "redlegs"
+    ],
+    "ersgn": [],
+    "ersgd": [],
+    "ersgb": [],
+    "ersz": [],
+    "erb": [],
+    "eg": [
+      "glede",
+      "gleed",
+      "ledge"
+    ],
+    "egc": [],
+    "egs": [
+      "gledes",
+      "gleeds",
+      "ledges",
+      "sledge"
+    ],
+    "egsa": [],
+    "egsg": [],
+    "egsz": [],
+    "egb": [],
+    "h": [
+      "held"
+    ],
+    "ha": [
+      "haled"
+    ],
+    "hac": [],
+    "has": [
+      "lashed",
+      "shaled"
+    ],
+    "hasa": [],
+    "hasg": [],
+    "hasz": [],
+    "hab": [],
+    "hr": [],
+    "hg": [],
+    "u": [
+      "duel",
+      "leud",
+      "lude"
+    ],
+    "ua": [],
+    "ur": [
+      "lured",
+      "ruled"
+    ],
+    "urc": [
+      "curdle",
+      "curled"
+    ],
+    "urca": [],
+    "urcg": [],
+    "urcz": [],
+    "urs": [],
+    "urb": [
+      "burled"
+    ],
+    "urba": [
+      "durable"
+    ],
+    "urban": [],
+    "urbad": [],
+    "urbab": [],
+    "urbg": [
+      "bludger",
+      "burgled"
+    ],
+    "urbgn": [],
+    "urbgd": [],
+    "urbgb": [],
+    "urbz": [],
+    "ug": [
+      "glued",
+      "luged"
+    ],
+    "ugc": [
+      "cudgel"
+    ],
+    "ugca": [],
+    "ugcg": [],
+    "ugcz": [],
+    "ugs": [
+      "sludge"
+    ],
+    "ugsa": [],
+    "ugsg": [
+      "slugged"
+    ],
+    "ugsgn": [
+      "snuggled"
+    ],
+    "ugsgd": [],
+    "ugsgb": [],
+    "ugsz": [],
+    "ugb": [
+      "bugled",
+      "bulged"
+    ],
+    "ugba": [],
+    "ugbg": [],
+    "ugbz": []
+  },
+  "scoreTokens": [
+    "08f9f207697e1d7441f6cf383be82407c94a80dd552317e933497d58692f5e63",
+    "1be18f1d905ee8eb215e6f7411bc6c3188201d61c84a6a0b6da853925fd6126d",
+    "0769cce9dc4e9b2490b80435a6e71f42bcfa63574b6df1509703ff905a90fd0a",
+    "e80f3d3ee30cd34282cff8bb8a1d18003d171fa929cdafb2368d319eb2ce563f",
+    "b9f8ef4b308a63f99a1dd35d0cd0fb4e4d2f16c7d3fa1b98049e5d7572556e12"
+  ]
+}
