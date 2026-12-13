@@ -1,0 +1,190 @@
+{
+  "start": "gin",
+  "target": [
+    "spurring",
+    "nursling",
+    "slurping",
+    "upspring",
+    "prinking",
+    "prissing"
+  ],
+  "steps": [
+    {
+      "options": "slp"
+    },
+    {
+      "options": "sri"
+    },
+    {
+      "options": "kus"
+    },
+    {
+      "options": "snp"
+    },
+    {
+      "options": "yar"
+    }
+  ],
+  "dictionary": {
+    "s": [
+      "gins",
+      "sign",
+      "sing"
+    ],
+    "ss": [
+      "signs",
+      "sings"
+    ],
+    "ssk": [],
+    "ssu": [],
+    "sss": [],
+    "sr": [
+      "girns",
+      "grins",
+      "rings"
+    ],
+    "srk": [],
+    "sru": [
+      "unrigs"
+    ],
+    "srus": [],
+    "srun": [
+      "nursing"
+    ],
+    "sruny": [],
+    "sruna": [],
+    "srunr": [],
+    "srup": [
+      "pursing"
+    ],
+    "srupy": [],
+    "srupa": [],
+    "srupr": [
+      "spurring"
+    ],
+    "srs": [],
+    "si": [],
+    "l": [
+      "ling"
+    ],
+    "ls": [
+      "lings",
+      "sling"
+    ],
+    "lsk": [],
+    "lsu": [
+      "lungis",
+      "sluing"
+    ],
+    "lsus": [],
+    "lsun": [
+      "unsling"
+    ],
+    "lsuny": [],
+    "lsuna": [],
+    "lsunr": [
+      "nursling"
+    ],
+    "lsup": [
+      "pulings",
+      "pulsing"
+    ],
+    "lsupy": [],
+    "lsupa": [],
+    "lsupr": [
+      "slurping"
+    ],
+    "lss": [
+      "slings"
+    ],
+    "lsss": [],
+    "lssn": [],
+    "lssp": [],
+    "lr": [],
+    "li": [],
+    "p": [
+      "ping"
+    ],
+    "ps": [
+      "pings"
+    ],
+    "psk": [],
+    "psu": [
+      "pignus",
+      "spuing"
+    ],
+    "psus": [],
+    "psun": [],
+    "psup": [
+      "supping",
+      "uppings"
+    ],
+    "psupy": [],
+    "psupa": [],
+    "psupr": [
+      "upspring"
+    ],
+    "pss": [],
+    "pr": [],
+    "pi": [
+      "piing"
+    ],
+    "pik": [
+      "piking"
+    ],
+    "piks": [
+      "pigskin",
+      "spiking"
+    ],
+    "piksy": [],
+    "piksa": [],
+    "piksr": [],
+    "pikn": [
+      "kingpin",
+      "pinking"
+    ],
+    "pikny": [],
+    "pikna": [],
+    "piknr": [
+      "prinking"
+    ],
+    "pikp": [
+      "kipping"
+    ],
+    "pikpy": [],
+    "pikpa": [],
+    "pikpr": [],
+    "piu": [],
+    "pis": [
+      "siping"
+    ],
+    "piss": [
+      "pissing"
+    ],
+    "pissy": [],
+    "pissa": [],
+    "pissr": [
+      "prissing"
+    ],
+    "pisn": [
+      "sniping"
+    ],
+    "pisny": [],
+    "pisna": [],
+    "pisnr": [],
+    "pisp": [
+      "pipings",
+      "sipping"
+    ],
+    "pispy": [],
+    "pispa": [],
+    "pispr": []
+  },
+  "scoreTokens": [
+    "f11d03028b81d2b0b634de3ac0d207a653a0f89975a5bb157270fdb66d4e4a17",
+    "7612ec84edab49a855c24b72cf8d7f050a4e7c757799cee8e7206a6bd88637a3",
+    "a836498e08743e4e4251376ed0e9562beba38f132eefa88e9b1a499df9b6194f",
+    "2782116fbc21dc074af44fb4cc47ede503c5ce65d9f147b7d22f9171689e0aab",
+    "b6cd5cdf88b9d6a69bfaa06d4fab8226a25d5ad999ee7e49e6d98b4d4380d2cf"
+  ]
+}
