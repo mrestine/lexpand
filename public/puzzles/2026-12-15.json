@@ -1,0 +1,144 @@
+{
+  "start": "rec",
+  "target": [
+    "chloride",
+    "children",
+    "firelock",
+    "flockier"
+  ],
+  "steps": [
+    {
+      "options": "uiw"
+    },
+    {
+      "options": "dki"
+    },
+    {
+      "options": "lzb"
+    },
+    {
+      "options": "fyh"
+    },
+    {
+      "options": "oxn"
+    }
+  ],
+  "dictionary": {
+    "u": [
+      "cure",
+      "ecru"
+    ],
+    "ud": [
+      "crude",
+      "cured"
+    ],
+    "udl": [
+      "curdle",
+      "curled"
+    ],
+    "udlf": [],
+    "udly": [
+      "crudely"
+    ],
+    "udlyo": [],
+    "udlyx": [],
+    "udlyn": [],
+    "udlh": [
+      "lurched"
+    ],
+    "udlho": [],
+    "udlhx": [],
+    "udlhn": [],
+    "udz": [],
+    "udb": [
+      "curbed"
+    ],
+    "udbf": [],
+    "udby": [],
+    "udbh": [],
+    "uk": [],
+    "ui": [
+      "curie",
+      "ureic"
+    ],
+    "uil": [],
+    "uiz": [],
+    "uib": [],
+    "i": [
+      "cire",
+      "rice"
+    ],
+    "id": [
+      "cider",
+      "cried",
+      "dicer",
+      "riced"
+    ],
+    "idl": [
+      "clerid"
+    ],
+    "idlf": [],
+    "idly": [],
+    "idlh": [
+      "eldrich"
+    ],
+    "idlho": [
+      "chloride"
+    ],
+    "idlhx": [],
+    "idlhn": [
+      "children"
+    ],
+    "idz": [],
+    "idb": [],
+    "ik": [
+      "icker"
+    ],
+    "ikl": [
+      "licker"
+    ],
+    "iklf": [
+      "fickler",
+      "flicker"
+    ],
+    "iklfo": [
+      "firelock",
+      "flockier"
+    ],
+    "iklfx": [],
+    "iklfn": [],
+    "ikly": [],
+    "iklh": [],
+    "ikz": [],
+    "ikb": [
+      "bicker"
+    ],
+    "ikbf": [],
+    "ikby": [],
+    "ikbh": [],
+    "ii": [
+      "icier"
+    ],
+    "iil": [],
+    "iiz": [],
+    "iib": [],
+    "w": [
+      "crew"
+    ],
+    "wd": [],
+    "wk": [
+      "wreck"
+    ],
+    "wkl": [],
+    "wkz": [],
+    "wkb": [],
+    "wi": []
+  },
+  "scoreTokens": [
+    "6cceec849fdb5777a9353d4f59ed282901c381cc95284ec3de0d75bc57a15f15",
+    "f1ab5dc3ba7ce930b8de1961f06ceacb2139f69adbd5fc9b82a2a25ceb696273",
+    "56394a63362bbd57908ff0b98af0d98e70ab5b4d5e925b62acbb58e80f9f51fc",
+    "9f9121b3ff14b3af81da6c06ad52f054911a3f4ab6f3dd54eb118a95ca123b09",
+    "817bee39501c7c9720ed55306be234355f9a2194bebabed54eccb8d1fe85e274"
+  ]
+}
