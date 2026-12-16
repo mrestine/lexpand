@@ -1,0 +1,88 @@
+{
+  "start": "sol",
+  "target": [
+    "oinomels",
+    "simoleon"
+  ],
+  "steps": [
+    {
+      "options": "eum"
+    },
+    {
+      "options": "ngz"
+    },
+    {
+      "options": "yqi"
+    },
+    {
+      "options": "bmn"
+    },
+    {
+      "options": "tgo"
+    }
+  ],
+  "dictionary": {
+    "e": [
+      "lose",
+      "oles",
+      "sloe",
+      "sole"
+    ],
+    "en": [
+      "enols",
+      "lenos",
+      "noels"
+    ],
+    "eny": [],
+    "enq": [],
+    "eni": [
+      "eloins",
+      "insole",
+      "lesion",
+      "oleins"
+    ],
+    "enib": [],
+    "enim": [
+      "lomeins"
+    ],
+    "enimt": [],
+    "enimg": [],
+    "enimo": [
+      "oinomels",
+      "simoleon"
+    ],
+    "enin": [],
+    "eg": [
+      "loges",
+      "ogles"
+    ],
+    "egy": [],
+    "egq": [],
+    "egi": [],
+    "ez": [],
+    "u": [
+      "soul"
+    ],
+    "un": [],
+    "ug": [],
+    "uz": [],
+    "m": [
+      "mols"
+    ],
+    "mn": [],
+    "mg": [
+      "gloms"
+    ],
+    "mgy": [],
+    "mgq": [],
+    "mgi": [],
+    "mz": []
+  },
+  "scoreTokens": [
+    "a14b60015bc972b0fd834cacb9d8298fc55262f5294e5bf62ff8286d25eb267c",
+    "e2ecf8bbecddcc1635690fd1d355a1a86ba3d89241948b44bd2bcfa7c5a14bd4",
+    "f35fbe0337c63ae89536800e3868d19e76562b7f62f2757d8335b85f6c20d761",
+    "fa0a24263a44364b37f175c4219baaeea7fc414f5072c90c3163556231462be7",
+    "4b738b7b8a6f43083e2d075ae24ba32aa3faea205d2c1f8edbfc333d6f05f25f"
+  ]
+}
