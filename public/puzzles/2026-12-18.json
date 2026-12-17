@@ -1,0 +1,125 @@
+{
+  "start": "man",
+  "target": [
+    "mannitol"
+  ],
+  "steps": [
+    {
+      "options": "doe"
+    },
+    {
+      "options": "yti"
+    },
+    {
+      "options": "nzb"
+    },
+    {
+      "options": "hrl"
+    },
+    {
+      "options": "tgk"
+    }
+  ],
+  "dictionary": {
+    "d": [
+      "damn"
+    ],
+    "dy": [],
+    "dt": [],
+    "di": [],
+    "o": [
+      "mano",
+      "moan",
+      "noma"
+    ],
+    "oy": [
+      "anomy"
+    ],
+    "oyn": [
+      "anonym"
+    ],
+    "oynh": [],
+    "oynr": [],
+    "oynl": [],
+    "oyz": [],
+    "oyb": [],
+    "ot": [
+      "toman"
+    ],
+    "otn": [],
+    "otz": [],
+    "otb": [],
+    "oi": [
+      "amino"
+    ],
+    "oin": [
+      "amnion",
+      "nomina"
+    ],
+    "oinh": [],
+    "oinr": [],
+    "oinl": [
+      "nominal"
+    ],
+    "oinlt": [
+      "mannitol"
+    ],
+    "oinlg": [],
+    "oinlk": [],
+    "oiz": [],
+    "oib": [],
+    "e": [
+      "amen",
+      "mane",
+      "mean",
+      "name",
+      "nema"
+    ],
+    "ey": [
+      "meany",
+      "yamen"
+    ],
+    "eyn": [],
+    "eyz": [],
+    "eyb": [
+      "baymen",
+      "byname"
+    ],
+    "eybh": [],
+    "eybr": [],
+    "eybl": [],
+    "et": [
+      "ament",
+      "meant",
+      "menta"
+    ],
+    "etn": [],
+    "etz": [],
+    "etb": [
+      "batmen"
+    ],
+    "etbh": [],
+    "etbr": [],
+    "etbl": [
+      "lambent"
+    ],
+    "etblt": [],
+    "etblg": [],
+    "etblk": [],
+    "ei": [
+      "amine",
+      "anime",
+      "minae"
+    ],
+    "ein": [],
+    "eiz": [],
+    "eib": []
+  },
+  "scoreTokens": [
+    "af1d21aa2f0513c5dc5bb0edb4f7998dab01605540c21427657002cf3cdc0479",
+    "eae34e834a67893259536d7cfe57bdf0621577d1cea02be72f3b0c3b2d669119",
+    "f0bfa9f497f2e3d2b518c721b4a5ea76750e45d79c1c2593bf09d9b235508f14",
+    "8a13cc780c0f7893586a890e19ca9afdbed68e15f1fbbdcfea4efd67c2d64645",
+    "4ad2321acc36ab3b037b153f986b71d56229f95fb99397a64693a03d83f74386"
+  ]
+}
