@@ -1,0 +1,113 @@
+{
+  "start": "pur",
+  "target": [
+    "turpeths"
+  ],
+  "steps": [
+    {
+      "options": "ois"
+    },
+    {
+      "options": "kes"
+    },
+    {
+      "options": "ktp"
+    },
+    {
+      "options": "qkt"
+    },
+    {
+      "options": "uhq"
+    }
+  ],
+  "dictionary": {
+    "o": [
+      "pour",
+      "roup"
+    ],
+    "ok": [],
+    "oe": [],
+    "os": [
+      "pours",
+      "roups"
+    ],
+    "osk": [],
+    "ost": [
+      "sprout",
+      "stupor"
+    ],
+    "ostq": [],
+    "ostk": [],
+    "ostt": [],
+    "osp": [],
+    "i": [
+      "puri"
+    ],
+    "ik": [],
+    "ie": [],
+    "is": [
+      "puris",
+      "sirup"
+    ],
+    "isk": [],
+    "ist": [
+      "purist",
+      "upstir"
+    ],
+    "istq": [],
+    "istk": [],
+    "istt": [],
+    "isp": [],
+    "s": [
+      "purs",
+      "spur"
+    ],
+    "sk": [],
+    "se": [
+      "purse",
+      "sprue",
+      "super"
+    ],
+    "sek": [],
+    "set": [
+      "erupts",
+      "purest"
+    ],
+    "setq": [],
+    "setk": [],
+    "sett": [
+      "putters",
+      "sputter"
+    ],
+    "settu": [],
+    "setth": [
+      "turpeths"
+    ],
+    "settq": [],
+    "sep": [
+      "supper",
+      "uppers"
+    ],
+    "sepq": [],
+    "sepk": [],
+    "sept": [],
+    "ss": [
+      "spurs"
+    ],
+    "ssk": [],
+    "sst": [
+      "spurts"
+    ],
+    "sstq": [],
+    "sstk": [],
+    "sstt": [],
+    "ssp": []
+  },
+  "scoreTokens": [
+    "0929da71a191d3c05a4f029da1436cfb46c12c588f8c94b0c5933c595e057ca7",
+    "2e4ee69228b0c336f33986a9a59bf11add49b16cecad2f4520d3c1669c3e46b2",
+    "ee5ebef5b7a6d39862dd13e17502543e6c64e5bbbdcd657ddd7a520f2887a96b",
+    "26ee1397f886930709fb54d373a94ff6bc11048b68ae4ec7b9fbd15852b94b1f",
+    "a161ab2ce4c99cb6707585e7593968f185cdbd42ee9301a13d05bf69c7779e49"
+  ]
+}
