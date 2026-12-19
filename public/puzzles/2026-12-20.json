@@ -1,0 +1,135 @@
+{
+  "start": "pus",
+  "target": [
+    "couplets",
+    "octuples",
+    "potlucks"
+  ],
+  "steps": [
+    {
+      "options": "toc"
+    },
+    {
+      "options": "osl"
+    },
+    {
+      "options": "ekx"
+    },
+    {
+      "options": "weo"
+    },
+    {
+      "options": "emt"
+    }
+  ],
+  "dictionary": {
+    "t": [
+      "puts",
+      "tups"
+    ],
+    "to": [
+      "pouts",
+      "spout",
+      "stoup"
+    ],
+    "toe": [],
+    "tok": [],
+    "tox": [],
+    "ts": [],
+    "tl": [],
+    "o": [
+      "opus",
+      "soup"
+    ],
+    "oo": [],
+    "os": [
+      "soups"
+    ],
+    "ose": [
+      "opuses",
+      "spouse"
+    ],
+    "osew": [],
+    "osee": [
+      "espouse"
+    ],
+    "oseee": [],
+    "oseem": [],
+    "oseet": [],
+    "oseo": [],
+    "osk": [],
+    "osx": [],
+    "ol": [
+      "loups"
+    ],
+    "ole": [
+      "loupes"
+    ],
+    "olew": [],
+    "olee": [],
+    "oleo": [],
+    "olk": [],
+    "olx": [],
+    "c": [
+      "cups",
+      "cusp",
+      "scup"
+    ],
+    "co": [
+      "coups"
+    ],
+    "coe": [
+      "coupes"
+    ],
+    "coew": [],
+    "coee": [],
+    "coeo": [],
+    "cok": [],
+    "cox": [],
+    "cs": [
+      "cusps",
+      "scups"
+    ],
+    "cse": [],
+    "csk": [],
+    "csx": [],
+    "cl": [
+      "sculp"
+    ],
+    "cle": [
+      "cupels"
+    ],
+    "clew": [],
+    "clee": [],
+    "cleo": [
+      "couples"
+    ],
+    "cleoe": [],
+    "cleom": [],
+    "cleot": [
+      "couplets",
+      "octuples"
+    ],
+    "clk": [
+      "plucks"
+    ],
+    "clkw": [],
+    "clke": [],
+    "clko": [
+      "lockups"
+    ],
+    "clkoe": [],
+    "clkom": [],
+    "clkot": [
+      "potlucks"
+    ],
+    "clx": []
+  },
+  "scoreTokens": [
+    "837b285ad3722639cfea55e5f2db1773f0cf8b4736e3bbfee1bf1337e84dd3aa",
+    "79b0d58a64bae994ca448c4806badfeab79d440d5b41b3c41a585d978061d502",
+    "cbddf82b36bca0e2f22f36ce39719e505fe1b35321c569e335657c232f2d51b9",
+    "03ff44afa21bca2a4a55832065eba3b6b94897c1a0ece5f00468f7b2fb91cf66",
+    "eee5fc3098b997e1de5f36c0d54d9938ab2a07ddddeffcd81df835f452d9ac58"
+  ]
+}
