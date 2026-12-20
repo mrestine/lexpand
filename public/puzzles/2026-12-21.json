@@ -1,0 +1,173 @@
+{
+  "start": "ore",
+  "target": [
+    "overside",
+    "avodires",
+    "avoiders"
+  ],
+  "steps": [
+    {
+      "options": "szt"
+    },
+    {
+      "options": "iad"
+    },
+    {
+      "options": "eaj"
+    },
+    {
+      "options": "vxo"
+    },
+    {
+      "options": "xda"
+    }
+  ],
+  "dictionary": {
+    "s": [
+      "eros",
+      "ores",
+      "roes",
+      "rose",
+      "sore"
+    ],
+    "si": [
+      "osier"
+    ],
+    "sie": [
+      "soiree"
+    ],
+    "siev": [
+      "erosive"
+    ],
+    "sievx": [],
+    "sievd": [
+      "overside"
+    ],
+    "sieva": [],
+    "siex": [],
+    "sieo": [],
+    "sia": [
+      "ariose"
+    ],
+    "siav": [
+      "ovaries"
+    ],
+    "siavx": [],
+    "siavd": [
+      "avodires",
+      "avoiders"
+    ],
+    "siava": [],
+    "siax": [],
+    "siao": [],
+    "sij": [],
+    "sa": [
+      "arose"
+    ],
+    "sae": [],
+    "saa": [],
+    "saj": [],
+    "sd": [
+      "doers",
+      "doser",
+      "redos",
+      "resod",
+      "rosed"
+    ],
+    "sde": [
+      "erodes",
+      "redoes"
+    ],
+    "sdev": [],
+    "sdex": [
+      "redoxes"
+    ],
+    "sdexx": [],
+    "sdexd": [],
+    "sdexa": [],
+    "sdeo": [],
+    "sda": [
+      "adores",
+      "oreads",
+      "sarode",
+      "soared"
+    ],
+    "sdav": [
+      "oversad",
+      "savored"
+    ],
+    "sdavx": [],
+    "sdavd": [],
+    "sdava": [],
+    "sdax": [],
+    "sdao": [
+      "roadeos"
+    ],
+    "sdaox": [],
+    "sdaod": [],
+    "sdaoa": [],
+    "sdj": [],
+    "z": [
+      "zero"
+    ],
+    "zi": [],
+    "za": [],
+    "zd": [
+      "dozer"
+    ],
+    "zde": [
+      "zeroed"
+    ],
+    "zdev": [],
+    "zdex": [],
+    "zdeo": [],
+    "zda": [],
+    "zdj": [],
+    "t": [
+      "rote",
+      "tore"
+    ],
+    "ti": [],
+    "ta": [
+      "oater",
+      "orate"
+    ],
+    "tae": [],
+    "taa": [
+      "aortae"
+    ],
+    "taav": [],
+    "taax": [],
+    "taao": [],
+    "taj": [],
+    "td": [
+      "doter",
+      "trode"
+    ],
+    "tde": [
+      "teredo"
+    ],
+    "tdev": [
+      "revoted"
+    ],
+    "tdevx": [],
+    "tdevd": [],
+    "tdeva": [],
+    "tdex": [],
+    "tdeo": [],
+    "tda": [
+      "orated"
+    ],
+    "tdav": [],
+    "tdax": [],
+    "tdao": [],
+    "tdj": []
+  },
+  "scoreTokens": [
+    "2bbef1431d1aed0fef6a991f3ee7f1768274c4b44d7cfcdb58b09a6d296ec065",
+    "8b74510f293d3b6eb22b74d02952a4262b92f10a5027d8d83663264fbfb699db",
+    "ee7e5d07cbeb260426b18a47e15168bfbadb2291ea74560147e4087747403b2d",
+    "d11547446f95f506b9a7b6f6a0f4a5a9cdf5b17843b3e1e4b135c79a00962ef3",
+    "7662f65868f1b63057a941aecb1b947af96bc8058ae7f3f03a105f8306f99df2"
+  ]
+}
