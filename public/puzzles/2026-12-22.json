@@ -1,0 +1,279 @@
+{
+  "start": "ope",
+  "target": [
+    "depictor",
+    "periodic",
+    "tetrapod",
+    "dioptase",
+    "postdate",
+    "outleapt",
+    "octupled",
+    "clupeoid",
+    "upcoiled",
+    "copulate",
+    "petiolar",
+    "pistoled",
+    "ploidies"
+  ],
+  "steps": [
+    {
+      "options": "cdl"
+    },
+    {
+      "options": "urs"
+    },
+    {
+      "options": "itc"
+    },
+    {
+      "options": "dpa"
+    },
+    {
+      "options": "tif"
+    }
+  ],
+  "dictionary": {
+    "c": [
+      "cope"
+    ],
+    "cu": [
+      "coupe"
+    ],
+    "cui": [],
+    "cut": [],
+    "cuc": [],
+    "cr": [
+      "coper"
+    ],
+    "cri": [
+      "copier"
+    ],
+    "crid": [
+      "percoid"
+    ],
+    "cridt": [
+      "depictor"
+    ],
+    "cridi": [
+      "periodic"
+    ],
+    "cridf": [],
+    "crip": [
+      "croppie"
+    ],
+    "cript": [],
+    "cripi": [],
+    "cripf": [],
+    "cria": [],
+    "crt": [
+      "copter"
+    ],
+    "crtd": [],
+    "crtp": [],
+    "crta": [],
+    "crc": [],
+    "cs": [
+      "copes",
+      "copse",
+      "scope"
+    ],
+    "csi": [
+      "copies"
+    ],
+    "csid": [],
+    "csip": [],
+    "csia": [],
+    "cst": [],
+    "csc": [],
+    "d": [
+      "dope",
+      "oped"
+    ],
+    "du": [],
+    "dr": [
+      "doper",
+      "pedro",
+      "pored",
+      "roped"
+    ],
+    "dri": [
+      "dopier",
+      "period"
+    ],
+    "drid": [],
+    "drip": [],
+    "dria": [],
+    "drt": [
+      "deport",
+      "ported",
+      "redtop"
+    ],
+    "drtd": [],
+    "drtp": [],
+    "drta": [
+      "adopter",
+      "readopt"
+    ],
+    "drtat": [
+      "tetrapod"
+    ],
+    "drtai": [],
+    "drtaf": [],
+    "drc": [],
+    "ds": [
+      "dopes",
+      "posed",
+      "spode"
+    ],
+    "dsi": [
+      "poised"
+    ],
+    "dsid": [],
+    "dsip": [],
+    "dsia": [
+      "adipose"
+    ],
+    "dsiat": [
+      "dioptase"
+    ],
+    "dsiai": [],
+    "dsiaf": [],
+    "dst": [
+      "depots",
+      "despot",
+      "posted",
+      "stoped"
+    ],
+    "dstd": [],
+    "dstp": [
+      "stopped"
+    ],
+    "dstpt": [],
+    "dstpi": [],
+    "dstpf": [],
+    "dsta": [
+      "podesta"
+    ],
+    "dstat": [
+      "postdate"
+    ],
+    "dstai": [
+      "dioptase"
+    ],
+    "dstaf": [],
+    "dsc": [
+      "scoped"
+    ],
+    "dscd": [],
+    "dscp": [],
+    "dsca": [
+      "peascod"
+    ],
+    "dscat": [],
+    "dscai": [],
+    "dscaf": [],
+    "l": [
+      "lope",
+      "pole"
+    ],
+    "lu": [
+      "loupe"
+    ],
+    "lui": [],
+    "lut": [
+      "tupelo"
+    ],
+    "lutd": [],
+    "lutp": [],
+    "luta": [
+      "outleap"
+    ],
+    "lutat": [
+      "outleapt"
+    ],
+    "lutai": [],
+    "lutaf": [],
+    "luc": [
+      "couple"
+    ],
+    "lucd": [
+      "coupled"
+    ],
+    "lucdt": [
+      "octupled"
+    ],
+    "lucdi": [
+      "clupeoid",
+      "upcoiled"
+    ],
+    "lucdf": [],
+    "lucp": [],
+    "luca": [
+      "copulae"
+    ],
+    "lucat": [
+      "copulate"
+    ],
+    "lucai": [],
+    "lucaf": [],
+    "lr": [
+      "loper",
+      "poler",
+      "prole"
+    ],
+    "lri": [],
+    "lrt": [
+      "petrol",
+      "replot"
+    ],
+    "lrtd": [
+      "droplet"
+    ],
+    "lrtdt": [],
+    "lrtdi": [],
+    "lrtdf": [],
+    "lrtp": [],
+    "lrta": [
+      "prolate"
+    ],
+    "lrtat": [],
+    "lrtai": [
+      "petiolar"
+    ],
+    "lrtaf": [],
+    "lrc": [],
+    "ls": [
+      "lopes",
+      "poles",
+      "slope"
+    ],
+    "lsi": [
+      "pilose",
+      "poleis"
+    ],
+    "lsid": [
+      "despoil",
+      "diploes",
+      "dipoles",
+      "spoiled"
+    ],
+    "lsidt": [
+      "pistoled"
+    ],
+    "lsidi": [
+      "ploidies"
+    ],
+    "lsidf": [],
+    "lsip": [],
+    "lsia": [],
+    "lst": [],
+    "lsc": []
+  },
+  "scoreTokens": [
+    "ea41af31e249ea79e0bdcbe467d9ef7c14d4e4ee17f9f6de41b40495dfd45019",
+    "f8dfb12466cafaf2838c715007077d27b1b11e457cb5e166eac3dad05bd43a56",
+    "78b4bc9452356bec04f1c06aa039586d5654152cff4db465dcf90085f7e50a7c",
+    "ac89f6b4dd9a1f87107bdc288708863c86bc5cf2d006b97f959546958a1f15e7",
+    "b9c8c0bbd7ab3582dcc4973164467e0795a4423acc7ca174c91e419e2b97aefc"
+  ]
+}
