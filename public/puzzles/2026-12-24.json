@@ -1,0 +1,149 @@
+{
+  "start": "nog",
+  "target": [
+    "flogging",
+    "frogging"
+  ],
+  "steps": [
+    {
+      "options": "gob"
+    },
+    {
+      "options": "kis"
+    },
+    {
+      "options": "lrs"
+    },
+    {
+      "options": "guy"
+    },
+    {
+      "options": "kfu"
+    }
+  ],
+  "dictionary": {
+    "g": [
+      "gong",
+      "nogg"
+    ],
+    "gk": [],
+    "gi": [
+      "going"
+    ],
+    "gil": [
+      "ogling"
+    ],
+    "gilg": [
+      "logging"
+    ],
+    "gilgk": [],
+    "gilgf": [
+      "flogging"
+    ],
+    "gilgu": [],
+    "gilu": [],
+    "gily": [],
+    "gir": [
+      "goring",
+      "gringo"
+    ],
+    "girg": [
+      "gorging"
+    ],
+    "girgk": [],
+    "girgf": [
+      "frogging"
+    ],
+    "girgu": [],
+    "giru": [
+      "roguing",
+      "rouging"
+    ],
+    "giruk": [],
+    "giruf": [],
+    "giruu": [],
+    "giry": [],
+    "gis": [
+      "goings"
+    ],
+    "gisg": [],
+    "gisu": [],
+    "gisy": [],
+    "gs": [
+      "gongs",
+      "noggs"
+    ],
+    "gsl": [],
+    "gsr": [],
+    "gss": [],
+    "o": [
+      "goon"
+    ],
+    "ok": [],
+    "oi": [],
+    "os": [
+      "goons"
+    ],
+    "osl": [],
+    "osr": [],
+    "oss": [],
+    "b": [
+      "bong"
+    ],
+    "bk": [],
+    "bi": [
+      "bingo",
+      "boing"
+    ],
+    "bil": [
+      "globin",
+      "goblin"
+    ],
+    "bilg": [
+      "globing"
+    ],
+    "bilgk": [],
+    "bilgf": [],
+    "bilgu": [],
+    "bilu": [],
+    "bily": [
+      "ignobly"
+    ],
+    "bilyk": [],
+    "bilyf": [],
+    "bilyu": [],
+    "bir": [
+      "boring",
+      "orbing",
+      "robing"
+    ],
+    "birg": [],
+    "biru": [],
+    "biry": [],
+    "bis": [
+      "bingos",
+      "gibson"
+    ],
+    "bisg": [],
+    "bisu": [
+      "bousing"
+    ],
+    "bisuk": [],
+    "bisuf": [],
+    "bisuu": [],
+    "bisy": [],
+    "bs": [
+      "bongs"
+    ],
+    "bsl": [],
+    "bsr": [],
+    "bss": []
+  },
+  "scoreTokens": [
+    "0931562caf05d45e6b68b9c573d70ef253f30ba6515a81435b426fa9083b5d5c",
+    "215c3c2cde2c1c295c57c797c4f6401f2fa53029111bd85897170bd723e82d94",
+    "1db5b044b588c9fb208f530f625048f702f52c90bc4ca2de71acda59a7a6b593",
+    "6de7ef0e759c862136b583d99c87cd14cdc21953fd5d84724b9ee90454df6951",
+    "40e2a48d48b43f906159dc2f3b6db20587ac0d49d431c263e03a832856a3a7c8"
+  ]
+}
