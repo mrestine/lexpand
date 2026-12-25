@@ -1,0 +1,181 @@
+{
+  "start": "dol",
+  "target": [
+    "melodies",
+    "melodise",
+    "modelers",
+    "morseled",
+    "remodels",
+    "delouser",
+    "urodeles",
+    "dolesome",
+    "rowelled",
+    "welldoer"
+  ],
+  "steps": [
+    {
+      "options": "srw"
+    },
+    {
+      "options": "iro"
+    },
+    {
+      "options": "iez"
+    },
+    {
+      "options": "red"
+    },
+    {
+      "options": "mul"
+    }
+  ],
+  "dictionary": {
+    "s": [
+      "dols",
+      "olds",
+      "sold"
+    ],
+    "si": [
+      "diols",
+      "idols",
+      "lidos",
+      "sloid",
+      "soldi",
+      "solid"
+    ],
+    "sii": [
+      "solidi"
+    ],
+    "siir": [],
+    "siie": [
+      "doilies",
+      "idolise"
+    ],
+    "siiem": [],
+    "siieu": [],
+    "siiel": [],
+    "siid": [],
+    "sie": [
+      "oldies",
+      "siloed",
+      "soiled"
+    ],
+    "sier": [
+      "soldier",
+      "solider"
+    ],
+    "sierm": [],
+    "sieru": [],
+    "sierl": [],
+    "siee": [
+      "oilseed"
+    ],
+    "sieem": [
+      "melodies",
+      "melodise"
+    ],
+    "sieeu": [],
+    "sieel": [],
+    "sied": [
+      "dildoes"
+    ],
+    "siedm": [],
+    "siedu": [],
+    "siedl": [],
+    "siz": [],
+    "sr": [
+      "lords"
+    ],
+    "sri": [],
+    "sre": [
+      "dorsel",
+      "resold",
+      "solder"
+    ],
+    "srer": [],
+    "sree": [
+      "resoled"
+    ],
+    "sreem": [
+      "modelers",
+      "morseled",
+      "remodels"
+    ],
+    "sreeu": [
+      "delouser",
+      "urodeles"
+    ],
+    "sreel": [],
+    "sred": [],
+    "srz": [],
+    "so": [
+      "soldo"
+    ],
+    "soi": [],
+    "soe": [
+      "loosed",
+      "oodles",
+      "soloed"
+    ],
+    "soer": [],
+    "soee": [
+      "doolees"
+    ],
+    "soeem": [
+      "dolesome"
+    ],
+    "soeeu": [],
+    "soeel": [],
+    "soed": [
+      "doodles"
+    ],
+    "soedm": [],
+    "soedu": [],
+    "soedl": [],
+    "soz": [],
+    "r": [
+      "lord"
+    ],
+    "ri": [],
+    "rr": [],
+    "ro": [
+      "dolor",
+      "drool"
+    ],
+    "roi": [],
+    "roe": [],
+    "roz": [],
+    "w": [
+      "wold"
+    ],
+    "wi": [],
+    "wr": [
+      "world"
+    ],
+    "wri": [],
+    "wre": [
+      "weldor"
+    ],
+    "wrer": [],
+    "wree": [
+      "lowered",
+      "roweled"
+    ],
+    "wreem": [],
+    "wreeu": [],
+    "wreel": [
+      "rowelled",
+      "welldoer"
+    ],
+    "wred": [],
+    "wrz": [],
+    "wo": []
+  },
+  "scoreTokens": [
+    "4dac7c71ad07147d613d8d6d50fe117d43234805897e3e666e2638a50c172860",
+    "d9ec8715366c6b9367e52e2d3cc980081dd1c567c3db0341563c9dea38378cb4",
+    "b337ed1ca1d2a3109b1eea6a899126436c45db5e61fe5dd8870861713b54b620",
+    "0cbb28aeb0b43657900688e550ffdc00bb1f214404e52393ae313f3c15d42a0c",
+    "933375d449e129842181d93064fd82cab38c79906d8e26738658969f725f3476"
+  ]
+}
