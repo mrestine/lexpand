@@ -1,0 +1,239 @@
+{
+  "start": "err",
+  "target": [
+    "redwares",
+    "reframes",
+    "earworms",
+    "forearms",
+    "forbears",
+    "absorber",
+    "reabsorb",
+    "raftered",
+    "bartered",
+    "purebred",
+    "bourtree"
+  ],
+  "steps": [
+    {
+      "options": "aus"
+    },
+    {
+      "options": "spt"
+    },
+    {
+      "options": "deo"
+    },
+    {
+      "options": "emb"
+    },
+    {
+      "options": "wfb"
+    }
+  ],
+  "dictionary": {
+    "a": [
+      "rare",
+      "rear"
+    ],
+    "as": [
+      "rares",
+      "raser",
+      "rears"
+    ],
+    "asd": [
+      "darers",
+      "drears"
+    ],
+    "asde": [
+      "readers",
+      "redears",
+      "rereads"
+    ],
+    "asdew": [
+      "redwares"
+    ],
+    "asdef": [],
+    "asdeb": [],
+    "asdm": [],
+    "asdb": [],
+    "ase": [
+      "eraser",
+      "searer"
+    ],
+    "asee": [],
+    "asem": [
+      "reamers",
+      "smearer"
+    ],
+    "asemw": [],
+    "asemf": [
+      "reframes"
+    ],
+    "asemb": [],
+    "aseb": [
+      "bearers"
+    ],
+    "asebw": [],
+    "asebf": [],
+    "asebb": [],
+    "aso": [
+      "soarer"
+    ],
+    "asoe": [],
+    "asom": [
+      "remoras",
+      "roamers"
+    ],
+    "asomw": [
+      "earworms"
+    ],
+    "asomf": [
+      "forearms"
+    ],
+    "asomb": [],
+    "asob": [
+      "arbores"
+    ],
+    "asobw": [],
+    "asobf": [
+      "forbears"
+    ],
+    "asobb": [
+      "absorber",
+      "reabsorb"
+    ],
+    "ap": [
+      "parer",
+      "raper"
+    ],
+    "apd": [
+      "draper",
+      "parred"
+    ],
+    "apde": [],
+    "apdm": [],
+    "apdb": [],
+    "ape": [
+      "reaper"
+    ],
+    "apee": [],
+    "apem": [],
+    "apeb": [],
+    "apo": [],
+    "at": [
+      "rater",
+      "tarre",
+      "terra"
+    ],
+    "atd": [
+      "darter",
+      "retard",
+      "tarred",
+      "trader"
+    ],
+    "atde": [
+      "retread",
+      "treader"
+    ],
+    "atdew": [],
+    "atdef": [
+      "raftered"
+    ],
+    "atdeb": [
+      "bartered"
+    ],
+    "atdm": [],
+    "atdb": [],
+    "ate": [
+      "retear",
+      "tearer",
+      "terrae"
+    ],
+    "atee": [],
+    "atem": [],
+    "ateb": [
+      "rebater"
+    ],
+    "atebw": [],
+    "atebf": [],
+    "atebb": [],
+    "ato": [],
+    "u": [
+      "ruer"
+    ],
+    "us": [
+      "ruers",
+      "surer"
+    ],
+    "usd": [],
+    "use": [],
+    "uso": [
+      "rouser",
+      "sourer"
+    ],
+    "usoe": [],
+    "usom": [],
+    "usob": [],
+    "up": [
+      "purer"
+    ],
+    "upd": [
+      "purred"
+    ],
+    "upde": [
+      "perdure"
+    ],
+    "updew": [],
+    "updef": [],
+    "updeb": [
+      "purebred"
+    ],
+    "updm": [],
+    "updb": [],
+    "upe": [],
+    "upo": [
+      "pourer",
+      "repour"
+    ],
+    "upoe": [],
+    "upom": [],
+    "upob": [],
+    "ut": [
+      "truer"
+    ],
+    "utd": [],
+    "ute": [
+      "ureter"
+    ],
+    "utee": [],
+    "utem": [],
+    "uteb": [],
+    "uto": [
+      "router",
+      "tourer"
+    ],
+    "utoe": [
+      "reroute"
+    ],
+    "utoew": [],
+    "utoef": [],
+    "utoeb": [
+      "bourtree"
+    ],
+    "utom": [],
+    "utob": [],
+    "s": [
+      "errs"
+    ],
+    "ss": [],
+    "sp": [],
+    "st": []
+  },
+  "scoreTokens": [
+    "c40b5e660d0c45a2b1f61fe754701773b84d3e85d708c9301edccb3fad6963a4",
+    "62fa56d3ba3030d34e324f3025ee5369b72e29893e994a2249e1f6066a5f7cf5",
+    "250724893e56e04e659e3eadca288e11aa6e8d462accddfc774aaf2c794584dd",
+    "540033671cc5a1a8d5045a3bddaf38ff337800c90f174132de55fe9d8d57e5eb",
+    "31075642d888b8eb48aa8867d72855c7f3e0122d7b3306d29eef80f8cbbef6a8"
+  ]
+}
