@@ -1,0 +1,133 @@
+{
+  "start": "sol",
+  "target": [
+    "lowlifes"
+  ],
+  "steps": [
+    {
+      "options": "ihm"
+    },
+    {
+      "options": "fek"
+    },
+    {
+      "options": "pse"
+    },
+    {
+      "options": "nbl"
+    },
+    {
+      "options": "zwo"
+    }
+  ],
+  "dictionary": {
+    "i": [
+      "oils",
+      "silo",
+      "soil",
+      "soli"
+    ],
+    "if": [
+      "filos",
+      "foils"
+    ],
+    "ifp": [],
+    "ifs": [
+      "fossil"
+    ],
+    "ifsn": [],
+    "ifsb": [],
+    "ifsl": [],
+    "ife": [
+      "filose"
+    ],
+    "ifen": [
+      "olefins"
+    ],
+    "ifenz": [],
+    "ifenw": [],
+    "ifeno": [],
+    "ifeb": [
+      "foibles"
+    ],
+    "ifebz": [],
+    "ifebw": [],
+    "ifebo": [],
+    "ifel": [
+      "follies"
+    ],
+    "ifelz": [],
+    "ifelw": [
+      "lowlifes"
+    ],
+    "ifelo": [],
+    "ie": [
+      "solei"
+    ],
+    "iep": [
+      "pilose",
+      "poleis"
+    ],
+    "iepn": [
+      "epsilon",
+      "pinoles"
+    ],
+    "iepnz": [],
+    "iepnw": [],
+    "iepno": [],
+    "iepb": [],
+    "iepl": [],
+    "ies": [],
+    "iee": [],
+    "ik": [
+      "kilos"
+    ],
+    "ikp": [],
+    "iks": [],
+    "ike": [],
+    "h": [
+      "hols"
+    ],
+    "hf": [],
+    "he": [
+      "helos",
+      "holes",
+      "hosel",
+      "sheol"
+    ],
+    "hep": [],
+    "hes": [
+      "hosels",
+      "sheols"
+    ],
+    "hesn": [],
+    "hesb": [],
+    "hesl": [],
+    "hee": [],
+    "hk": [
+      "holks",
+      "kohls"
+    ],
+    "hkp": [],
+    "hks": [],
+    "hke": [],
+    "m": [
+      "mols"
+    ],
+    "mf": [],
+    "me": [
+      "moles"
+    ],
+    "mep": [],
+    "mes": [],
+    "mee": [],
+    "mk": []
+  },
+  "scoreTokens": [
+    "113e3d79b2139d95f1573e10988296aee8ac31147ad9e0e5342719d6dca61898",
+    "e23bb8007efcc29e312f530d3fd5ebd624fffe7cbe7d3ca837233f9bd7dcd38b",
+    "17ea25eed3ed1b4e7eab87f3866f707352c91ea44ba4f2deb30990fd6904c116",
+    "e2d3d87f00a559d66c6e4ec72f0406485aeedc0701361a65c8a9deb2e1726ec2",
+    "c1a0b7bd00ccea33d51c3899c88651137ad3ebf12d2671221f3f94d287caf358"
+  ]
+}
