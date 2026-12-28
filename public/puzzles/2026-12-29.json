@@ -1,0 +1,77 @@
+{
+  "start": "bys",
+  "target": [
+    "blousily"
+  ],
+  "steps": [
+    {
+      "options": "ueo"
+    },
+    {
+      "options": "zeu"
+    },
+    {
+      "options": "djl"
+    },
+    {
+      "options": "lmu"
+    },
+    {
+      "options": "ikh"
+    }
+  ],
+  "dictionary": {
+    "u": [
+      "busy",
+      "buys"
+    ],
+    "uz": [],
+    "ue": [],
+    "uu": [],
+    "e": [
+      "beys",
+      "byes"
+    ],
+    "ez": [],
+    "ee": [],
+    "eu": [],
+    "o": [
+      "boys",
+      "sybo",
+      "yobs"
+    ],
+    "oz": [],
+    "oe": [
+      "obeys"
+    ],
+    "oed": [],
+    "oej": [],
+    "oel": [],
+    "ou": [
+      "bousy",
+      "buoys"
+    ],
+    "oud": [],
+    "ouj": [],
+    "oul": [
+      "blousy"
+    ],
+    "oull": [
+      "solubly"
+    ],
+    "oulli": [
+      "blousily"
+    ],
+    "oullk": [],
+    "oullh": [],
+    "oulm": [],
+    "oulu": []
+  },
+  "scoreTokens": [
+    "12122e588daa2042dfa5786f10abde4465d0eacea1910af5456908f9aa9397e8",
+    "27e20e468b3a012b1ffcab20e9125cda6d41f7e6f345f8466d4ae0a6d9acdb4e",
+    "6139e42bfc43f883aa29175fc1d8cfb220b4441a8514f288b7b6191e98fc1a51",
+    "a1ad22f1746ca864798acc07609e1b834707cbdb6b79eb6ac9ca5449c5efbd9c",
+    "1fbad4e16cec5accfed23ff497d6de193a8f426561ad7edf54102bb4d1472ad9"
+  ]
+}
