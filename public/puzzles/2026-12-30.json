@@ -1,0 +1,226 @@
+{
+  "start": "nit",
+  "target": [
+    "thespian",
+    "gahnites",
+    "estating",
+    "tangiest",
+    "mangiest",
+    "mintages",
+    "misagent",
+    "steaming",
+    "steapsin"
+  ],
+  "steps": [
+    {
+      "options": "asp"
+    },
+    {
+      "options": "mks"
+    },
+    {
+      "options": "hta"
+    },
+    {
+      "options": "pxg"
+    },
+    {
+      "options": "yez"
+    }
+  ],
+  "dictionary": {
+    "a": [
+      "anti",
+      "tain"
+    ],
+    "am": [
+      "matin"
+    ],
+    "amh": [],
+    "amt": [
+      "mattin",
+      "titman"
+    ],
+    "amtp": [],
+    "amtx": [],
+    "amtg": [
+      "matting"
+    ],
+    "amtgy": [],
+    "amtge": [],
+    "amtgz": [],
+    "ama": [],
+    "ak": [
+      "takin"
+    ],
+    "akh": [],
+    "akt": [],
+    "aka": [],
+    "as": [
+      "antis",
+      "saint",
+      "satin",
+      "stain",
+      "tains"
+    ],
+    "ash": [
+      "shanti"
+    ],
+    "ashp": [
+      "hatpins"
+    ],
+    "ashpy": [],
+    "ashpe": [
+      "thespian"
+    ],
+    "ashpz": [],
+    "ashx": [],
+    "ashg": [
+      "hasting"
+    ],
+    "ashgy": [],
+    "ashge": [
+      "gahnites"
+    ],
+    "ashgz": [],
+    "ast": [
+      "taints",
+      "tanist",
+      "titans"
+    ],
+    "astp": [],
+    "astx": [],
+    "astg": [
+      "stating",
+      "tasting"
+    ],
+    "astgy": [],
+    "astge": [
+      "estating",
+      "tangiest"
+    ],
+    "astgz": [],
+    "asa": [],
+    "s": [
+      "nits",
+      "snit",
+      "tins"
+    ],
+    "sm": [
+      "mints"
+    ],
+    "smh": [],
+    "smt": [],
+    "sma": [
+      "mantis",
+      "matins"
+    ],
+    "smap": [
+      "pitmans"
+    ],
+    "smapy": [],
+    "smape": [],
+    "smapz": [],
+    "smax": [],
+    "smag": [
+      "masting",
+      "matings"
+    ],
+    "smagy": [],
+    "smage": [
+      "mangiest",
+      "mintages",
+      "misagent",
+      "steaming"
+    ],
+    "smagz": [],
+    "sk": [
+      "knits",
+      "skint",
+      "stink"
+    ],
+    "skh": [
+      "thinks"
+    ],
+    "skhp": [],
+    "skhx": [],
+    "skhg": [
+      "knights"
+    ],
+    "skhgy": [],
+    "skhge": [],
+    "skhgz": [],
+    "skt": [],
+    "ska": [
+      "takins"
+    ],
+    "skap": [],
+    "skax": [],
+    "skag": [
+      "skating",
+      "staking",
+      "takings",
+      "tasking"
+    ],
+    "skagy": [],
+    "skage": [],
+    "skagz": [],
+    "ss": [
+      "snits"
+    ],
+    "ssh": [],
+    "sst": [
+      "stints"
+    ],
+    "sstp": [],
+    "sstx": [],
+    "sstg": [],
+    "ssa": [
+      "saints",
+      "satins",
+      "stains"
+    ],
+    "ssap": [
+      "pissant",
+      "ptisans"
+    ],
+    "ssapy": [],
+    "ssape": [
+      "steapsin"
+    ],
+    "ssapz": [],
+    "ssax": [],
+    "ssag": [],
+    "p": [
+      "pint"
+    ],
+    "pm": [],
+    "pk": [],
+    "ps": [
+      "pints"
+    ],
+    "psh": [],
+    "pst": [],
+    "psa": [
+      "paints",
+      "patins",
+      "pintas",
+      "ptisan"
+    ],
+    "psap": [],
+    "psax": [],
+    "psag": [
+      "pasting"
+    ],
+    "psagy": [],
+    "psage": [],
+    "psagz": []
+  },
+  "scoreTokens": [
+    "947b32813f0209f7301cb65ad7b25d9e1f92721c58fb597b85abe9a80291f1b0",
+    "0291801d8a2dc1b977361473798402f097685eb4925817b413c28cb33dbc27e5",
+    "482cf7fc0a30ae9ece0c9ec04200e8849a974b2a3105c01e741a3adca787cbe8",
+    "1a5d272f6e06292a706dcfa1de5cd7e77f691398d482d9ec40a7cc43ddbf5bb8",
+    "6293d78ee95db8f4c9d3dcf068e8ef282dc7916d076d689679fad18f846602b3"
+  ]
+}
