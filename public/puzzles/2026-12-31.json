@@ -1,0 +1,135 @@
+{
+  "start": "are",
+  "target": [
+    "allergic"
+  ],
+  "steps": [
+    {
+      "options": "gka"
+    },
+    {
+      "options": "ilp"
+    },
+    {
+      "options": "kid"
+    },
+    {
+      "options": "hcf"
+    },
+    {
+      "options": "lku"
+    }
+  ],
+  "dictionary": {
+    "g": [
+      "ager",
+      "gear",
+      "rage"
+    ],
+    "gi": [],
+    "gl": [
+      "argle",
+      "glare",
+      "lager",
+      "large",
+      "regal"
+    ],
+    "glk": [],
+    "gli": [
+      "glaire"
+    ],
+    "glih": [],
+    "glic": [
+      "glacier",
+      "gracile"
+    ],
+    "glicl": [
+      "allergic"
+    ],
+    "glick": [],
+    "glicu": [],
+    "glif": [
+      "fragile"
+    ],
+    "glifl": [],
+    "glifk": [],
+    "glifu": [],
+    "gld": [
+      "argled",
+      "glared"
+    ],
+    "gldh": [],
+    "gldc": [],
+    "gldf": [],
+    "gp": [
+      "gaper",
+      "grape",
+      "pager",
+      "parge"
+    ],
+    "gpk": [],
+    "gpi": [],
+    "gpd": [
+      "parged"
+    ],
+    "gpdh": [
+      "graphed"
+    ],
+    "gpdhl": [],
+    "gpdhk": [],
+    "gpdhu": [],
+    "gpdc": [],
+    "gpdf": [],
+    "k": [
+      "rake"
+    ],
+    "ki": [],
+    "kl": [
+      "laker"
+    ],
+    "klk": [],
+    "kli": [
+      "lakier"
+    ],
+    "klih": [],
+    "klic": [],
+    "klif": [
+      "flakier"
+    ],
+    "klifl": [],
+    "klifk": [],
+    "klifu": [],
+    "kld": [
+      "darkle",
+      "larked"
+    ],
+    "kldh": [],
+    "kldc": [],
+    "kldf": [],
+    "kp": [],
+    "a": [
+      "area"
+    ],
+    "ai": [],
+    "al": [
+      "areal"
+    ],
+    "alk": [],
+    "ali": [
+      "aerial",
+      "realia"
+    ],
+    "alih": [],
+    "alic": [],
+    "alif": [],
+    "ald": [],
+    "ap": []
+  },
+  "scoreTokens": [
+    "be095901c4bc5ba0f6274651a1ade58cf6a600f316156c7f511822270e5ce88d",
+    "ecf45c94237f7576a324b68be6ccd64f272c2e93b5e6d609ef5a516e0e3d7051",
+    "a6010c9c75109d7f753e7220e6d51b7e1252d937f11385e639b5e5da4dd36519",
+    "b9d1c2e4dbaaf715a6f818593b2e0cceacfaf2a1313ec6f122a9af9b7195869e",
+    "068a80a2b0e3cea6b6ffa061962f996b0a19f8f6307e6929e5dae6f276b77588"
+  ]
+}
