@@ -1,0 +1,105 @@
+{
+  "start": "ais",
+  "target": [
+    "discards"
+  ],
+  "steps": [
+    {
+      "options": "dcp"
+    },
+    {
+      "options": "bdq"
+    },
+    {
+      "options": "dzl"
+    },
+    {
+      "options": "riu"
+    },
+    {
+      "options": "sua"
+    }
+  ],
+  "dictionary": {
+    "d": [
+      "aids",
+      "dais",
+      "sadi",
+      "said"
+    ],
+    "db": [],
+    "dd": [],
+    "dq": [
+      "qaids"
+    ],
+    "dqd": [],
+    "dqz": [],
+    "dql": [],
+    "c": [
+      "asci"
+    ],
+    "cb": [
+      "basic"
+    ],
+    "cbd": [],
+    "cbz": [],
+    "cbl": [],
+    "cd": [
+      "acids",
+      "asdic",
+      "cadis",
+      "caids"
+    ],
+    "cdd": [
+      "caddis"
+    ],
+    "cddr": [
+      "discard"
+    ],
+    "cddrs": [
+      "discards"
+    ],
+    "cddru": [],
+    "cddra": [],
+    "cddi": [
+      "diacids"
+    ],
+    "cddis": [],
+    "cddiu": [],
+    "cddia": [],
+    "cddu": [],
+    "cdz": [],
+    "cdl": [
+      "alcids"
+    ],
+    "cdlr": [],
+    "cdli": [],
+    "cdlu": [],
+    "cq": [],
+    "p": [
+      "pias"
+    ],
+    "pb": [],
+    "pd": [
+      "padis",
+      "sapid"
+    ],
+    "pdd": [],
+    "pdz": [],
+    "pdl": [
+      "plaids",
+      "salpid"
+    ],
+    "pdlr": [],
+    "pdli": [],
+    "pdlu": [],
+    "pq": []
+  },
+  "scoreTokens": [
+    "b5a07e28fd6c297e30644d9384ebebe53d429f053c058a0ccde9bbfb0371ca22",
+    "5cbe35b4c3087d20df7ffdc1a1168ec66eb16b843fff778f750cd1a2db5c97dc",
+    "b7ddbeda6f3496e3f9988a3507facdeb315953a05f951458d48e9014cc7562de",
+    "4dea55c1a18a287b40d74ad18817351ad1fd581f541a0481055dac2b350ba1f7",
+    "bfff17e69873a898eb80f296ab007038964f2474743d34c4fa247f0c96945aff"
+  ]
+}
