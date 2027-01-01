@@ -1,0 +1,140 @@
+{
+  "start": "nim",
+  "target": [
+    "albumins",
+    "bimanual"
+  ],
+  "steps": [
+    {
+      "options": "xsa"
+    },
+    {
+      "options": "ocl"
+    },
+    {
+      "options": "mao"
+    },
+    {
+      "options": "mdu"
+    },
+    {
+      "options": "bgk"
+    }
+  ],
+  "dictionary": {
+    "x": [
+      "minx"
+    ],
+    "xo": [],
+    "xc": [],
+    "xl": [],
+    "s": [
+      "nims"
+    ],
+    "so": [],
+    "sc": [],
+    "sl": [
+      "limns"
+    ],
+    "slm": [],
+    "sla": [
+      "limans"
+    ],
+    "slam": [],
+    "slad": [],
+    "slau": [
+      "alumins"
+    ],
+    "slaub": [
+      "albumins"
+    ],
+    "slaug": [],
+    "slauk": [],
+    "slo": [],
+    "a": [
+      "amin",
+      "main",
+      "mina"
+    ],
+    "ao": [
+      "amino"
+    ],
+    "aom": [
+      "ammino"
+    ],
+    "aomm": [],
+    "aomd": [],
+    "aomu": [],
+    "aoa": [],
+    "aoo": [],
+    "ac": [
+      "amnic",
+      "manic"
+    ],
+    "acm": [],
+    "aca": [
+      "caiman",
+      "maniac"
+    ],
+    "acam": [],
+    "acad": [],
+    "acau": [],
+    "aco": [
+      "anomic",
+      "camion",
+      "manioc"
+    ],
+    "acom": [
+      "ammonic"
+    ],
+    "acomb": [],
+    "acomg": [],
+    "acomk": [],
+    "acod": [
+      "monacid",
+      "monadic",
+      "nomadic"
+    ],
+    "acodb": [],
+    "acodg": [],
+    "acodk": [],
+    "acou": [],
+    "al": [
+      "liman"
+    ],
+    "alm": [],
+    "ala": [
+      "animal",
+      "lamina",
+      "manila"
+    ],
+    "alam": [
+      "mailman"
+    ],
+    "alamb": [],
+    "alamg": [],
+    "alamk": [],
+    "alad": [],
+    "alau": [
+      "alumina"
+    ],
+    "alaub": [
+      "bimanual"
+    ],
+    "alaug": [],
+    "alauk": [],
+    "alo": [
+      "oilman"
+    ],
+    "alom": [],
+    "alod": [],
+    "alou": []
+  },
+  "scoreTokens": [
+    "a7310d7e5036c85e1634b581fe18899770107f3fcaacde650113e26c8aeaf4ce",
+    "8aa170a04b6bcca0837d228f8286c78e7af8af402274d61b30c80cfcc840ca06",
+    "5a6f0b6caa6dc8241e8c7b17ac3b9fe9562c1df4935927635ce65775b1977b66",
+    "85b75acde186d4c3de9bd3d546f41af9d14286a71deff6ee2882481a3cb25886",
+    "4ea9b78a67d839d33133b3efa44cd93d34eb454dbf65c59244768abaabdb9983"
+  ]
+}
