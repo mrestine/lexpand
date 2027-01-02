@@ -1,0 +1,167 @@
+{
+  "start": "els",
+  "target": [
+    "timeless",
+    "exitless",
+    "sextiles"
+  ],
+  "steps": [
+    {
+      "options": "dai"
+    },
+    {
+      "options": "zmx"
+    },
+    {
+      "options": "yje"
+    },
+    {
+      "options": "thw"
+    },
+    {
+      "options": "sjv"
+    }
+  ],
+  "dictionary": {
+    "d": [
+      "dels",
+      "elds",
+      "sled"
+    ],
+    "dz": [],
+    "dm": [
+      "melds"
+    ],
+    "dmy": [],
+    "dmj": [],
+    "dme": [],
+    "dx": [],
+    "a": [
+      "ales",
+      "lase",
+      "leas",
+      "sale",
+      "seal"
+    ],
+    "az": [
+      "lazes",
+      "zeals"
+    ],
+    "azy": [
+      "sleazy"
+    ],
+    "azyt": [],
+    "azyh": [],
+    "azyw": [],
+    "azj": [],
+    "aze": [
+      "sleaze"
+    ],
+    "azet": [
+      "teazels",
+      "teazles"
+    ],
+    "azets": [],
+    "azetj": [],
+    "azetv": [],
+    "azeh": [],
+    "azew": [],
+    "am": [
+      "almes",
+      "lames",
+      "males",
+      "meals"
+    ],
+    "amy": [
+      "measly"
+    ],
+    "amyt": [],
+    "amyh": [],
+    "amyw": [],
+    "amj": [],
+    "ame": [
+      "measle"
+    ],
+    "amet": [],
+    "ameh": [],
+    "amew": [],
+    "ax": [
+      "axels",
+      "axles"
+    ],
+    "axy": [],
+    "axj": [],
+    "axe": [],
+    "i": [
+      "isle",
+      "leis",
+      "lies"
+    ],
+    "iz": [],
+    "im": [
+      "limes",
+      "miles",
+      "slime",
+      "smile"
+    ],
+    "imy": [
+      "limeys",
+      "smiley"
+    ],
+    "imyt": [],
+    "imyh": [],
+    "imyw": [],
+    "imj": [],
+    "ime": [
+      "elemis"
+    ],
+    "imet": [
+      "elmiest"
+    ],
+    "imets": [
+      "timeless"
+    ],
+    "imetj": [],
+    "imetv": [],
+    "imeh": [],
+    "imew": [],
+    "ix": [
+      "lexis",
+      "silex"
+    ],
+    "ixy": [
+      "sexily"
+    ],
+    "ixyt": [],
+    "ixyh": [],
+    "ixyw": [],
+    "ixj": [],
+    "ixe": [
+      "exiles",
+      "ilexes"
+    ],
+    "ixet": [
+      "sextile"
+    ],
+    "ixets": [
+      "exitless",
+      "sextiles"
+    ],
+    "ixetj": [],
+    "ixetv": [],
+    "ixeh": [
+      "helixes"
+    ],
+    "ixehs": [],
+    "ixehj": [],
+    "ixehv": [],
+    "ixew": []
+  },
+  "scoreTokens": [
+    "e19b40de9f93cc9ebf975e0c3fff283cf4e163a7247c3307e1349ab815be39d7",
+    "f03c555c3b1c9d94f61062b8d6448d938afd982f094dbc4d1fee88b4a58cb192",
+    "abcd82a82852d3507742756faa6f6a2ce7e1c764d2eb4d3b02f3e03fde19e1a6",
+    "be5f5f85b969721bdbb98afe92d4071e8c71120d727405b70a6f81ada7e434ae",
+    "d77bf860743498b0e882268d974b66822519dff1ceb54584b7301bae7933f8c6"
+  ]
+}
